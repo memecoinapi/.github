@@ -1,0 +1,13 @@
+# Memecoin API
+
+> Multi-chain crypto, pump.fun, rug-risk, holder, bundle & whale REST + WebSocket API (88 endpoints) with official zero-dependency JS/Python SDKs and hosted MCP server.
+
+- Website: https://memecoinapi.com
+- OpenAPI 3.0 Spec: https://api.memecoinapi.com/openapi.json
+- Hosted MCP Server: https://api.memecoinapi.com/mcp
+- Upstream Status (zero-key): https://api.memecoinapi.com/v1/crypto/status
+- Official JS/TS SDK: https://github.com/blixtrade/memecoin-api (`npm install @blixtrade/memecoin-api`)
+- Official Python SDK: https://github.com/blixtrade/memecoin-api-python (`pip install memecoin-api`)
+- Official MCP Server: https://github.com/blixtrade/memecoin-mcp-server (`npx -y memecoin-mcp-server`)
+- Focused pump.fun SDK: https://github.com/blixtrade/pumpfun-api (`npm install pumpfun-api`)
+- Full 45+ Tool Ecosystem: https://github.com/blixtrade · https://blixtrade.github.io
