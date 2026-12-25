@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Blix Trade & Memecoin API Discord
+    url: https://discord.gg/grokbot
+    about: Ask questions or discuss new endpoints live
+  - name: OpenAPI 3.0 Documentation
+    url: https://memecoinapi.com
+    about: Browse all 88 endpoints and get an API key
