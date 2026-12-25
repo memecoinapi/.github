@@ -1,0 +1,17 @@
+name: Bug Report
+description: Report a bug in an API endpoint, SDK, or MCP tool
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Endpoint, SDK method, or CLI command and the unexpected result.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
