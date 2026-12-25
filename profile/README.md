@@ -1,13 +1,19 @@
-<h1 align="center">Memecoin API</h1>
-
-<p align="center"><b>88 read-only endpoints for Solana, pump.fun &amp; 80+ chains — plus hosted &amp; stdio MCP for Claude, Cursor &amp; Windsurf.</b><br>
-New launches, bonding curves, graduations, holders, bundles, snipers, dev history, rug/honeypot checks, wallet PnL, trending coins &amp; perps.</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/memecoinapi/.github/main/assets/hero.svg" alt="Memecoin API — 88 Endpoints & MCP" width="100%">
+</p>
 
 <p align="center">
-  <a href="https://memecoinapi.com"><b>memecoinapi.com</b></a> &middot;
-  <a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a> &middot;
-  <a href="https://api.memecoinapi.com/openapi.json"><b>OpenAPI 3.0 Spec</b></a> &middot;
-  <a href="https://github.com/blixtrade"><b>All 45+ Open-Source Tools (@blixtrade) &rarr;</b></a>
+  <a href="https://memecoinapi.com"><img src="https://img.shields.io/badge/Endpoints-88-14f195?style=for-the-badge&labelColor=0b101b"></a>
+  <img src="https://img.shields.io/badge/Chains-80%2B-38bdf8?style=for-the-badge&labelColor=0b101b">
+  <img src="https://img.shields.io/badge/MCP-Hosted%20%26%20Stdio-8b5cf6?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0b101b">
+  <img src="https://img.shields.io/badge/OpenAPI-3.0-f3ba2f?style=for-the-badge&logo=openapiinitiative&logoColor=black&labelColor=0b101b">
+</p>
+
+<p align="center">
+  <b><a href="https://memecoinapi.com">🌐 memecoinapi.com</a></b> ·
+  <b><a href="https://memecoinapi.com/keys">🔑 Get API Key</a></b> ·
+  <b><a href="https://api.memecoinapi.com/openapi.json">📄 OpenAPI Spec</a></b> ·
+  <b><a href="https://github.com/blixtrade">🛠️ All 45+ Tools (@blixtrade)</a></b>
 </p>
 
 ---
