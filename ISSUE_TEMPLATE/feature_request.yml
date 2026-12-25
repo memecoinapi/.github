@@ -1,0 +1,10 @@
+name: Feature / Endpoint Request
+description: Request a new chain, endpoint, SDK helper, or MCP tool
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should be added?
+    validations:
+      required: true
